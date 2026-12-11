@@ -58,13 +58,13 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 ---
 
 <div class="emoji-links" id="interests">
-  <a href="https://www.youtube.com/Jawing" target="_blank" rel="noopener noreferrer" title="Piano & YouTube" aria-label="Piano and YouTube">🎹</a>
-  <a href="https://www.youtube.com/watch?v=6uddGul0oAc" target="_blank" rel="noopener noreferrer" title="A Jazzy Break" aria-label="A Jazzy Break">☕</a>
-  <a href="https://osu.ppy.sh/home" target="_blank" rel="noopener noreferrer" title="osu! Rhythm Game" aria-label="osu! Rhythm Game">🎵</a>
-  <a href="https://www.youtube.com/watch?v=E8obUdxnTlc" target="_blank" rel="noopener noreferrer" title="Ice Dancing — Torvill & Dean (1984)" aria-label="Ice Dancing — Torvill and Dean 1984">⛸️</a>
-  <a href="https://www.youtube.com/watch?v=hQuFP-26fb4" target="_blank" rel="noopener noreferrer" title="Brazilian Zouk" aria-label="Brazilian Zouk">💃</a>
-  <a href="https://mundolingo.org/" target="_blank" rel="noopener noreferrer" title="Mundo Lingo Language Exchange" aria-label="Mundo Lingo Language Exchange">🌎</a>
-  <a href="https://www.otakuthon.com/" target="_blank" rel="noopener noreferrer" title="Otakuthon Montréal" aria-label="Otakuthon Montréal">🌸</a>
+  <a href="https://www.youtube.com/Jawing" target="_blank" rel="noopener noreferrer" aria-label="Piano and YouTube">🎹</a>
+  <a href="https://www.youtube.com/watch?v=6uddGul0oAc" target="_blank" rel="noopener noreferrer" aria-label="A Jazzy Break">☕</a>
+  <a href="https://osu.ppy.sh/home" target="_blank" rel="noopener noreferrer" aria-label="osu! Rhythm Game">🎵</a>
+  <a href="https://www.youtube.com/watch?v=E8obUdxnTlc" target="_blank" rel="noopener noreferrer" aria-label="Ice Dancing">⛸️</a>
+  <a href="https://www.youtube.com/watch?v=hQuFP-26fb4" target="_blank" rel="noopener noreferrer" aria-label="Brazilian Zouk">💃</a>
+  <a href="https://mundolingo.org/" target="_blank" rel="noopener noreferrer" aria-label="Mundo Lingo Language Exchange">🌎</a>
+  <a href="https://www.otakuthon.com/" target="_blank" rel="noopener noreferrer" aria-label="Otakuthon Montréal">🌸</a>
 </div>
 
 ---
