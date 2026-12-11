@@ -2,7 +2,7 @@
 layout: default
 ---
 
-Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. Beyond research, a few [hobbies ✨](#hobbies).
+Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. A few of my [interests ✨](#interests) ~
 
 ---
 
@@ -57,7 +57,7 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 
 ---
 
-<div class="emoji-links" id="hobbies">
+<div class="emoji-links" id="interests">
   <a href="https://www.youtube.com/Jawing" target="_blank" rel="noopener noreferrer" title="Piano & YouTube" aria-label="Piano and YouTube">🎹</a>
   <a href="https://www.youtube.com/watch?v=6uddGul0oAc" target="_blank" rel="noopener noreferrer" title="A Jazzy Break" aria-label="A Jazzy Break">☕</a>
   <a href="https://osu.ppy.sh/home" target="_blank" rel="noopener noreferrer" title="osu! Rhythm Game" aria-label="osu! Rhythm Game">🎵</a>
