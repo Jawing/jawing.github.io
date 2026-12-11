@@ -10,7 +10,7 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 
 **Founder & ML Researcher — [Omi](https://github.com/Jawing/Omi)** \| Montréal, QC \| 2024–Present
 - Developing a real-time, user-aligned agentic social network governed by mutual information and bounded compute, analogous to real-life conversations with an engaging partner.
-- Building a PyTorch runtime that shares one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters with persistent memory, while using continuous-time RL to learn natural conversational rhythm in user and agent interactions.
+- Building a PyTorch runtime that shares one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters with persistent memory, paired with continuous-time RL to learn natural conversational rhythm in user and agent interactions.
 - Designing end-to-end training and multi-turn evaluation workflows to analyze user-agent behavior and failure modes, hypothesis-testing model architectures against instability and reward hacking.
 
 **AI Trainer & Model Evaluator** \| Freelance \| 2025–Present
