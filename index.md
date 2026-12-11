@@ -10,14 +10,14 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 
 **Founder & ML Researcher — [Omi](https://github.com/Jawing/Omi)** \| Montréal, QC \| 2024–Present
 - Developing a real-time, user-aligned agentic social network governed by mutual information and bounded compute, analogous to real-life conversations with an engaging partner.
-- Built a PyTorch runtime sharing one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters and persistent memory, paired with continuous-time RL to learn natural conversational rhythm across user and agent interactions.
-- Building end-to-end training and multi-turn evaluation workflows to analyze user-agent behavior and failure modes, hypothesis-testing model designs against instability and reward hacking.
+- Building a PyTorch runtime that shares one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters with persistent memory, while using continuous-time RL to learn natural conversational rhythm in user and agent interactions.
+- Designing end-to-end training and multi-turn evaluation workflows to analyze user-agent behavior and failure modes, hypothesis-testing model architectures against instability and reward hacking.
 
 **AI Trainer & Model Evaluator** \| Freelance \| 2025–Present
 - Evaluate and rank LLM outputs (RLHF) across general queries, code correctness, and safety criteria to improve alignment and quality, using multi-turn adversarial prompts and Python verification checks to document stability issues and isolate failure modes.
 - Fact-check model outputs against primary sources to catch hallucinations and constraint violations under atomic evaluation rubrics.
 
-**Prediction Market Tool** \| [Open Source](https://github.com/Jawing/predict) \| 2026–Present
+**Prediction Market Tool** \| [Open Source](https://github.com/Jawing/predict) \| 2026
 - Built a Python CLI analysis tool querying live prediction market APIs to estimate calibrated probabilities, evaluate statistical edge, and track user forecasting accuracy over time.
 
 ---
