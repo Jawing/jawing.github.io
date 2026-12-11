@@ -25,6 +25,9 @@ sidebar:
   - name: GitHub
     icon: <i class="fa-brands fa-github"></i>
     link: https://github.com/Jawing
+  - name: LinkedIn
+    icon: <i class="fa-brands fa-linkedin"></i>
+    link: https://www.linkedin.com/in/jizhou-wang/
   - name: Blog
     icon: <i class="fa-solid fa-pen"></i>
     link: /blog

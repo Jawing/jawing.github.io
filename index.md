@@ -2,29 +2,29 @@
 layout: default
 ---
 
-Machine Learning and Statistics graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) exploring [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and interactive AI systems. Co-founder of [Omi AI](https://github.com/Jawing/Omi), building cooperative [Gymnasium](https://gymnasium.farama.org/index.html) and [MuJoCo](https://mujoco.org/) simulations alongside a self-exploring agentic partner that adapts through multimodal dialogue.
+Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. Outside of research, I enjoy community volunteering, language exchange, social dancing, and online gaming.
 
 ---
 
 ## Current Work
 
-**Co-Founder & ML Researcher — [Omi AI](https://github.com/Jawing/Omi)** \| Montréal, QC \| 2024–Present
-- Developing a general self-exploring agentic partner that adapts and questions user actions through proactive multimodal dialogue and reflective feedback within a multi-agent RL environment.
-- Simulating cooperative and adversarial agent-user interactions in [Gymnasium](https://gymnasium.farama.org/index.html) and [MuJoCo](https://mujoco.org/) using self-supervised RL with self-generated random environments and structured tasks.
-- Building end-to-end training and multi-turn evaluation workflows to analyze agent-user behavior, alignment, model evolution, and failure modes—testing policies against instability and reward hacking under shifting dynamics.
-
-**Prediction Market Tool** \| [Open Source](https://github.com/Jawing/predict) \| 2026–Present
-- Built a Python CLI analysis tool querying live prediction market APIs to estimate calibrated probabilities, evaluating statistical edge and tracking user forecasting accuracy over time.
+**Founder & ML Researcher — [Omi](https://github.com/Jawing/Omi)** \| Montréal, QC \| 2024–Present
+- Developing a real-time, user-aligned agentic social network governed by mutual information and bounded compute, analogous to real-life conversations with an engaging partner.
+- Built a PyTorch runtime sharing one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters and persistent memory, paired with continuous-time RL to learn natural conversational rhythm across user and agent interactions.
+- Building end-to-end training and multi-turn evaluation workflows to analyze user-agent behavior and failure modes, hypothesis-testing model designs against instability and reward hacking.
 
 **AI Trainer & Model Evaluator** \| Freelance \| 2025–Present
-- Assessing and ranking LLM responses (RLHF) across logical reasoning, Python code correctness, and safety rubrics to improve alignment and quality, documenting stability issues with multi-turn adversarial prompts and Python verification checks.
-- Fact-checking model outputs against primary sources to catch subtle hallucinations and constraint violations under structured evaluation guidelines.
+- Evaluate and rank LLM outputs (RLHF) across general queries, code correctness, and safety criteria to improve alignment and quality, using multi-turn adversarial prompts and Python verification checks to document stability issues and isolate failure modes.
+- Fact-check model outputs against primary sources to catch hallucinations and constraint violations under atomic evaluation rubrics.
+
+**Prediction Market Tool** \| [Open Source](https://github.com/Jawing/predict) \| 2026–Present
+- Built a Python CLI analysis tool querying live prediction market APIs to estimate calibrated probabilities, evaluate statistical edge, and track user forecasting accuracy over time.
 
 ---
 
 ## Past Work & Projects
 
-**Machine Learning Researcher Intern** \| Humanware, Longueuil, QC \| 2022–2023 [<i class="fa-solid fa-file"></i>](./papers/Humanware_Internship_Report.pdf)
+**Machine Learning Research Intern** \| HumanWare, Longueuil, QC \| 2022–2023 [<i class="fa-solid fa-file"></i>](./papers/Humanware_Internship_Report.pdf)
 - Trained and evaluated object detection models (RegionCLIP), improving out-of-distribution generalization in unfamiliar environments.
 - Built an Android voice-guidance prototype for visually impaired users with continual-learning data collection.
 
@@ -46,7 +46,7 @@ Machine Learning and Statistics graduate ([UdeM](https://www.umontreal.ca/) & [M
 ### Additional Experience
 - **Summer Camp Counselor** \| Préville Summer Camp (Summer 2023) — Led daily robotics, science, music, dance, and sports activities for children aged 5–12.
 - **Orderly** \| [Grace Dart Extended Care Centre (CIUSSS ODIM)](https://www.ciusss-ouestmtl.gouv.qc.ca/installations/chsld/centre-de-soins-prolonges-grace-dart/) (2020–2021) — Supported residents' daily care routines and group activities in a clinical team.
-- **Web Dev & IT Support** \| [Centre Saint-Antoine 50+](http://centrestantoine50plus.org/) (2017) & [Age UK](https://www.ageuk.org.uk/) (2016) — Built an accessible senior website and led 1-on-1 tech coaching across PC, Android, and iOS devices.
+- **Web Dev & IT Support** \| [Centre Saint-Antoine 50+](http://centrestantoine50plus.org/) (2017) & [Age UK](https://www.ageuk.org.uk/) (2016) — Built an accessible website for seniors and led 1-on-1 tech coaching across PC, Android, and iOS devices.
 
 ---
 
@@ -57,8 +57,14 @@ Machine Learning and Statistics graduate ([UdeM](https://www.umontreal.ca/) & [M
 
 ---
 
-<div align="center">
-  <a href="https://osu.ppy.sh/home">🎵</a>
+<div class="emoji-links">
+  <a href="https://www.youtube.com/Jawing" title="Piano & YouTube" aria-label="Piano and YouTube">🎹</a>
+  <a href="https://www.youtube.com/watch?v=6uddGul0oAc" title="A Jazzy Break" aria-label="A Jazzy Break">☕</a>
+  <a href="https://osu.ppy.sh/home" title="osu! Rhythm Game" aria-label="osu! Rhythm Game">🎵</a>
+  <a href="https://youtu.be/mFGLGFv8Mu0?t=116" title="Figure Skating" aria-label="Figure Skating">⛸️</a>
+  <a href="https://www.youtube.com/watch?v=hQuFP-26fb4" title="Brazilian Zouk" aria-label="Brazilian Zouk">💃</a>
+  <a href="https://mundolingo.org/" title="Mundo Lingo Language Exchange" aria-label="Mundo Lingo Language Exchange">🌎</a>
+  <a href="https://www.otakuthon.com/" title="Otakuthon Montréal" aria-label="Otakuthon Montréal">🌸</a>
 </div>
 
 ---

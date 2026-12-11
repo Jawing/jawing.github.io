@@ -125,3 +125,36 @@ section hr {
   opacity: 1;
   outline: none;
 }
+
+.emoji-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.emoji-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 20px;
+  line-height: 1;
+  border-radius: 50%;
+  text-decoration: none;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.emoji-links a:hover,
+.emoji-links a:focus-visible {
+  transform: scale(1.18);
+  background-color: var(--clr-code-bg);
+  outline: none;
+}
+
+.emoji-links a:active {
+  transform: scale(0.95);
+}
