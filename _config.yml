@@ -28,6 +28,9 @@ sidebar:
   - name: LinkedIn
     icon: <i class="fa-brands fa-linkedin"></i>
     link: https://www.linkedin.com/in/jizhou-wang/
+  - name: Instagram
+    icon: <i class="fa-brands fa-instagram"></i>
+    link: https://www.instagram.com/june_omi
   - name: Blog
     icon: <i class="fa-solid fa-pen"></i>
     link: /blog

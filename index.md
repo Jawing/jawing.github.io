@@ -2,7 +2,7 @@
 layout: default
 ---
 
-Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. Outside of research, I enjoy community volunteering, language exchange, social dancing, and online gaming.
+Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. Beyond research, a few [hobbies ✨](#hobbies).
 
 ---
 
@@ -57,14 +57,14 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 
 ---
 
-<div class="emoji-links">
-  <a href="https://www.youtube.com/Jawing" title="Piano & YouTube" aria-label="Piano and YouTube">🎹</a>
-  <a href="https://www.youtube.com/watch?v=6uddGul0oAc" title="A Jazzy Break" aria-label="A Jazzy Break">☕</a>
-  <a href="https://osu.ppy.sh/home" title="osu! Rhythm Game" aria-label="osu! Rhythm Game">🎵</a>
-  <a href="https://youtu.be/mFGLGFv8Mu0?t=116" title="Figure Skating" aria-label="Figure Skating">⛸️</a>
-  <a href="https://www.youtube.com/watch?v=hQuFP-26fb4" title="Brazilian Zouk" aria-label="Brazilian Zouk">💃</a>
-  <a href="https://mundolingo.org/" title="Mundo Lingo Language Exchange" aria-label="Mundo Lingo Language Exchange">🌎</a>
-  <a href="https://www.otakuthon.com/" title="Otakuthon Montréal" aria-label="Otakuthon Montréal">🌸</a>
+<div class="emoji-links" id="hobbies">
+  <a href="https://www.youtube.com/Jawing" target="_blank" rel="noopener noreferrer" title="Piano & YouTube" aria-label="Piano and YouTube">🎹</a>
+  <a href="https://www.youtube.com/watch?v=6uddGul0oAc" target="_blank" rel="noopener noreferrer" title="A Jazzy Break" aria-label="A Jazzy Break">☕</a>
+  <a href="https://osu.ppy.sh/home" target="_blank" rel="noopener noreferrer" title="osu! Rhythm Game" aria-label="osu! Rhythm Game">🎵</a>
+  <a href="https://www.youtube.com/watch?v=E8obUdxnTlc" target="_blank" rel="noopener noreferrer" title="Ice Dancing — Torvill & Dean (1984)" aria-label="Ice Dancing — Torvill and Dean 1984">⛸️</a>
+  <a href="https://www.youtube.com/watch?v=hQuFP-26fb4" target="_blank" rel="noopener noreferrer" title="Brazilian Zouk" aria-label="Brazilian Zouk">💃</a>
+  <a href="https://mundolingo.org/" target="_blank" rel="noopener noreferrer" title="Mundo Lingo Language Exchange" aria-label="Mundo Lingo Language Exchange">🌎</a>
+  <a href="https://www.otakuthon.com/" target="_blank" rel="noopener noreferrer" title="Otakuthon Montréal" aria-label="Otakuthon Montréal">🌸</a>
 </div>
 
 ---
