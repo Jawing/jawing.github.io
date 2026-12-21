@@ -87,5 +87,5 @@ Flow Permeating Space<br/>
 ---
 
 <div align="center" class="back-to-top">
-  <a href="#top" aria-label="Back to top">↑ top</a>
+  <a href="#top" aria-label="Back to top"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></a>
 </div>

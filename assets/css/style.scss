@@ -165,31 +165,31 @@ section hr {
 
 .back-to-top {
   text-align: center;
-  margin-top: -10px;
+  margin-top: -6px;
 }
 
 .back-to-top a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border-radius: 999px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--clr-buttons-main-border);
+  background-color: var(--clr-buttons-main-bg);
+  color: var(--clr-buttons-main-text);
   font-size: 13px;
-  letter-spacing: 0.02em;
-  color: var(--clr-text);
-  opacity: 0.65;
+  line-height: 1;
   text-decoration: none;
-  transition: color 0.15s ease, opacity 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
 .back-to-top a:hover,
 .back-to-top a:focus-visible {
   color: var(--clr-a-text-hvr);
-  opacity: 1;
-  background-color: var(--clr-code-bg);
-  transform: translateY(-1px);
+  border-color: var(--clr-a-text-hvr);
+  transform: translateY(-2px);
   outline: none;
 }
 
