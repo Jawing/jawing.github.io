@@ -162,3 +162,38 @@ section hr {
 .emoji-links a:active {
   transform: scale(0.95);
 }
+
+.back-to-top {
+  display: flex;
+  justify-content: center;
+  margin-top: -8px;
+}
+
+.back-to-top a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  font-size: 16px;
+  line-height: 1;
+  border-radius: 50%;
+  color: var(--clr-text);
+  opacity: 0.65;
+  text-decoration: none;
+  transition: transform 0.15s ease, opacity 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.back-to-top a:hover,
+.back-to-top a:focus-visible {
+  color: var(--clr-a-text-hvr);
+  opacity: 1;
+  transform: translateY(-2px);
+  background-color: var(--clr-code-bg);
+  outline: none;
+}
+
+.back-to-top a:active {
+  transform: translateY(0);
+}
