@@ -2,13 +2,13 @@
 layout: default
 ---
 
-Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://github.com/Jawing/Omi), a user-aligned agentic social network where each user owns their personal conversational agent. A few of my [interests ✨](#interests) ~
+Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mila.quebec/) MSc, [McGill](https://www.mcgill.ca/) BSc) focusing on [multi-agent reinforcement learning](https://en.wikipedia.org/wiki/Multi-agent_reinforcement_learning) and theory, continuous adaptive AI systems, model design, and alignment. Founder of [Omi](https://jawing.github.io/Omi/architecture.html), a user-aligned agentic social network where each user owns their personal conversational agent. A few of my [interests ✨](#interests) ~
 
 ---
 
 ## Current Work
 
-**Founder & ML Researcher — [Omi](https://github.com/Jawing/Omi)** \| Montréal, QC \| 2024–Present
+**Founder & ML Researcher — [Omi](https://jawing.github.io/Omi/architecture.html)** \| Montréal, QC \| 2024–Present [<i class="fa-brands fa-github"></i>](https://github.com/Jawing/Omi)
 - Developing a real-time, user-aligned agentic social network governed by mutual information and bounded compute, analogous to real-life conversations with an engaging partner.
 - Building a PyTorch runtime that shares one open-weight LLM, preserving general knowledge across user-isolated, KL-regularized LoRA adapters with persistent memory, paired with continuous-time RL to learn natural conversational rhythm in user and agent interactions.
 - Designing end-to-end training and multi-turn evaluation workflows to analyze user-agent behavior and failure modes, hypothesis-testing model architectures against instability and reward hacking.
