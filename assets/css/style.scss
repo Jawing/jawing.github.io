@@ -163,28 +163,36 @@ section hr {
   transform: scale(0.95);
 }
 
-.footer-top {
+.back-to-top {
+  text-align: center;
+  margin-top: -10px;
+}
+
+.back-to-top a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 2px 4px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
   color: var(--clr-text);
-  font-size: 12px;
-  line-height: 1;
-  opacity: 0.75;
+  opacity: 0.65;
   text-decoration: none;
-  transition: color 0.15s ease, opacity 0.15s ease, transform 0.15s ease;
+  transition: color 0.15s ease, opacity 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
-.footer-top:hover,
-.footer-top:focus-visible {
+.back-to-top a:hover,
+.back-to-top a:focus-visible {
   color: var(--clr-a-text-hvr);
   opacity: 1;
+  background-color: var(--clr-code-bg);
   transform: translateY(-1px);
   outline: none;
 }
 
-.sidebar-footer .footer-top {
-  display: none;
+.back-to-top a:active {
+  transform: translateY(0);
 }
