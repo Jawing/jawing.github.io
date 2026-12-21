@@ -165,7 +165,7 @@ section hr {
 
 .back-to-top {
   text-align: center;
-  margin-top: -6px;
+  margin-top: 8px;
 }
 
 .back-to-top a {
@@ -174,20 +174,19 @@ section hr {
   justify-content: center;
   width: 44px;
   height: 44px;
-  border-radius: 50%;
-  background-color: var(--clr-buttons-main-bg);
-  color: var(--clr-buttons-main-text);
-  font-size: 13px;
+  color: var(--clr-text);
+  opacity: 0.55;
+  font-size: 14px;
   line-height: 1;
   text-decoration: none;
-  transition: color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+  transition: color 0.15s ease, opacity 0.15s ease, transform 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
 .back-to-top a:hover,
 .back-to-top a:focus-visible {
   color: var(--clr-a-text-hvr);
-  background-color: var(--clr-code-bg);
+  opacity: 1;
   transform: translateY(-2px);
   outline: none;
 }

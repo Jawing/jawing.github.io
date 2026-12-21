@@ -34,7 +34,7 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 **Convolution vs. Attention Generalization** \| UdeM & Mila, Montréal, QC \| 2022 [<i class="fa-solid fa-file"></i>](./papers/Conv_vs_Attention.pdf) [<i class="fa-solid fa-chart-line"></i>](./assets/images/shape-bias.html)
 - Benchmarked ResNet, ViT, and ConvNeXt using proxy shape-bias metrics on GAN-stylized images to evaluate representation stability across out-of-distribution visual styles.
 
-**Hockey Goal Prediction Service** \| UdeM & Mila, Montréal, QC \| 2021 [<i class="fa-solid fa-link"></i>](./_posts/2021-11-30-milestone-2.md)
+**Hockey Goal Prediction Service** \| UdeM & Mila, Montréal, QC \| 2021 [<i class="fa-solid fa-link"></i>](/2021/11/30/milestone-2.html)
 - Deployed an ensemble deep learning prediction API using Flask and Docker with experiment tracking in Comet.ml and interactive Plotly shot heatmaps.
 
 **Toxicity & Fairness Evaluation in Text** \| McGill University, Montréal, QC \| 2019 [<i class="fa-solid fa-file"></i>](./papers/Toxicity_Detection.pdf)
@@ -85,7 +85,3 @@ Flow Permeating Space<br/>
 </div>
 
 ---
-
-<div align="center" class="back-to-top">
-  <a href="#top" aria-label="Back to top"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></a>
-</div>
