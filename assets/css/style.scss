@@ -172,23 +172,22 @@ section hr {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  border: 1px solid var(--clr-buttons-main-border);
   background-color: var(--clr-buttons-main-bg);
   color: var(--clr-buttons-main-text);
   font-size: 13px;
   line-height: 1;
   text-decoration: none;
-  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+  transition: color 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
   -webkit-tap-highlight-color: transparent;
 }
 
 .back-to-top a:hover,
 .back-to-top a:focus-visible {
   color: var(--clr-a-text-hvr);
-  border-color: var(--clr-a-text-hvr);
+  background-color: var(--clr-code-bg);
   transform: translateY(-2px);
   outline: none;
 }
