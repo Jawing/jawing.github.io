@@ -17,7 +17,7 @@ Machine Learning graduate ([UdeM](https://www.umontreal.ca/) & [Mila](https://mi
 - Evaluate and rank LLM outputs (RLHF) across general queries, code correctness, and safety criteria to improve alignment and quality, using multi-turn adversarial prompts and Python verification checks to document stability issues and isolate failure modes.
 - Fact-check model outputs against primary sources to catch hallucinations and constraint violations under atomic evaluation rubrics.
 
-**Prediction Market Tool** \| [Open Source](https://github.com/Jawing/predict) \| 2026
+**Prediction Market Tool** \| 2026 [<i class="fa-brands fa-github"></i>](https://github.com/Jawing/predict)
 - Built a Python CLI analysis tool querying live prediction market APIs to estimate calibrated probabilities, evaluate statistical edge, and track user forecasting accuracy over time.
 
 ---
@@ -85,7 +85,3 @@ Flow Permeating Space<br/>
 </div>
 
 ---
-
-<div class="back-to-top">
-  <a href="#top" aria-label="Back to top">↑</a>
-</div>
